@@ -1,0 +1,7 @@
+bin/
+obj/
+release/
+superfine.db
+*.user
+*.suo
+.vs/
